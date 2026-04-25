@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f949cc701b3a1264593a52ead7f801c2, type: 3}
+  m_Name: Stun
+  m_EditorClassIdentifier: 
+  _MovingSpeed: 5
+  _RotationSpeed: 225
+  _BallCollisionKnockbackDistance: 1.5
+  _BallCollisionKnockbackDuration: 0.18
+  _ShieldLockDuration: 0.7
+  _ShieldReleaseSpeedMultiplier: 1.1
+  _ShieldCatchKnockbackDistance: 0.9
+  _ShieldCatchKnockbackDuration: 0.15
+  _BallRedirectSpeedMultiplier: 1.1
+  _PlayerCollisionKnockbackDistance: 0.35
+  _PlayerCollisionKnockbackDuration: 0.12
+  _ShieldReleaseEffect: {fileID: 0}
+  _IsStackingEnabled: 0
+  _MaxStack: 2
+  _Power: 3
+  _UIColor: {r: 0.98490566, g: 0.9411332, b: 0.27317193, a: 1}
+  _Image: {fileID: 21300000, guid: aa3f42cc7f8078d429f3360958ed677e, type: 3}
+  _Name: Stunner
+  _PassiveDesc: After X hits, your next shot creates a stunning shockwave around
+    where the ball hit.
